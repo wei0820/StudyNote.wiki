@@ -1,1 +1,26 @@
 View 相關 lisbs 
+
+
+            qmui                          : "com.qmuiteam:qmui:1.1.3",
+            autolayout                    : "com.zhy:autolayout:1.4.5",
+            pageStateManager              : 'com.github.hss01248:PageStateManager:1.0.3',
+            ultraPtr                      : 'in.srain.cube:ultra-ptr:1.0.11',
+            materialDialogs               : 'com.afollestad.material-dialogs:commons:0.9.4.2',
+            banner                        : 'com.xhb:xbanner:1.2.7',
+            jsbridge                      : 'com.github.lzyzsd:jsbridge:1.0.4',
+            indicator                     : 'com.github.hackware1993:MagicIndicator:1.5.0',
+            pickerview                    : "com.bigkoo:pickerview:2.0.8",
+            photoView                     : "com.github.chrisbanes.photoview:library:1.2.3",
+            paginate                      : "com.github.markomilos:paginate:0.5.1",
+            numberprogressbar             : "com.daimajia.numberprogressbar:library:1.2@aar",
+            vLayout                       : 'com.alibaba.android:vlayout:1.0.5@aar',
+            pdfView                       : 'com.github.barteksc:android-pdf-viewer:2.4.0',
+            nineoldandroids               : "com.nineoldandroids:library:2.4.0",
+            calligraphy                   : "uk.co.chrisjenx:calligraphy:2.3.0",                        //字体
+            superTextView                 : 'com.github.lygttpod:SuperTextView:2.1.5',
+            textView                      : "com.github.chenBingX:SuperTextView:v1.4",
+            blurringview                  : "com.fivehundredpx:blurringview:1.0.0",
+            marquee                       : "com.gongwen:marqueelibrary:1.1.3",
+            easyPopup                     : 'com.github.zyyoona7:EasyPopup:1.0.2',
+            pickers                       : 'com.github.addappcn:android-pickers:1.0.1',
+            CircularAnim                  : 'com.github.XunMengWinter:CircularAnim:0.4.1',
