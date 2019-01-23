@@ -1,0 +1,13 @@
+            utils                         : 'com.blankj:utilcode:1.17.2',
+            statusBarCompat               : 'com.github.niorgai:StatusBarCompat:2.1.3',
+            barlibrary                    : 'com.gyf.barlibrary:barlibrary:2.3.0',                      //状态栏
+            rvAdapterHelper               : 'com.github.CymChad:BaseRecyclerViewAdapterHelper:2.9.40',
+            stickyDecoration              : 'com.oushangfeng:PinnedSectionItemDecoration:1.2.4',
+            rvDivider                     : 'com.yqritc:recyclerview-flexibledivider:1.4.0',
+            fragmentation                 : 'me.yokeyword:fragmentation:1.1.9',
+            crash                         : 'com.deemons.crash:crash:1.0.0',
+            aRouter                       : 'com.alibaba:arouter-api:1.3.1',
+            aRouterApt                    : 'com.alibaba:arouter-compiler:1.1.4',
+            jodaTime                      : 'net.danlew:android.joda:2.9.9.1',
+            permissionsDispatcher         : 'com.github.hotchemi:permissionsdispatcher:3.3.1',
+            permissionsDispatcherProcessor: 'com.github.hotchemi:permissionsdispatcher-processor:3.3.1',
